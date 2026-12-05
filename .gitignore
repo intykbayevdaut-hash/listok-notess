@@ -1,0 +1,19 @@
+# Build artifacts
+dist/
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# Local user data and backups
+notes.json
+notes.json.bak
+notes.json.tmp
+notes.json.damaged-*
+
+# Editor / OS junk
+.vs/
+*.user
+Thumbs.db
+Desktop.ini
